@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+}
+button {
+  cursor: pointer;
+}
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
